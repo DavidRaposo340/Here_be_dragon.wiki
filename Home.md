@@ -9,6 +9,7 @@ In this mini-quest, you are asked to portray the classical situation of "The Maz
 Note: You are expected to use either Java or C++ to undertake this quest, with the IDE of your choice. At this point, there is no need to use classes, only the main program and/or auxiliary methods so that the code is modular, reusable and clearer. (KISS)
 
 Task #1. Basic Game Logic
+
 a) Let's start with the game map. Store in memory and print out (on console) the following map (no colours, textual characters only). Hint: Use a two-dimensional array, initialised on the declaration.
 
 
